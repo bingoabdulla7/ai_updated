@@ -1,0 +1,11 @@
+librosa
+numpy 
+noisereduce 
+sentence_transformers
+soundfile
+torch
+faiss-cpu
+scikit-learn
+pandas
+
+# pip install git+https://github.com/openai/whisper.git 
